@@ -1,78 +1,143 @@
-Hello, my name is Roman Vasylyk  
-  
+<div align="center">
 
-<br/>  
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f2027,50:203a43,100:2c5364&text=Roman%20Vasylyk&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Android%20Developer%20%7C%20Creative%20Builder&descAlignY=58&descSize=18" width="100%" />
 
+# Hi there, I'm Roman Vasylyk 👋
 
-## My Skill Set  
-<table><tr><td valign="top" width="33%">
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=23&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Full-Stack+Developer;Android+Developer;Frontend+and+Backend+Builder;Creating+modern+and+practical+projects" alt="Typing SVG" />
 
+<br/>
 
+<a href="https://github.com/RomanVasylyk" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-RomanVasylyk-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=RomanVasylyk&style=for-the-badge&color=0e75b6" />
+<img src="https://img.shields.io/github/followers/RomanVasylyk?style=for-the-badge&logo=github&color=1f6feb" />
 
-### Languages  
-<div align="center">  
-<a href="https://getbootstrap.com/docs/3.4/javascript/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/bootstrap-plain.svg" alt="Bootstrap" height="50" /></a>  
-<a href="https://www.w3schools.com/css/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="50" /></a>  
-<a href="https://en.wikipedia.org/wiki/HTML5" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" /></a>  
-<a href="https://www.cprogramming.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/c-original.svg" alt="C" height="50" /></a>  
-<a href="https://vuejs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/vuejs-original-wordmark.svg" alt="Vue.js" height="50" /></a>  
-<a href="https://www.android.com/intl/en_in/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/android-original-wordmark.svg" alt="Android" height="50" /></a>  
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>  
-<a href="https://www.python.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" /></a>  
-<a href="https://kotlinlang.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/kotlinlang-icon.svg" alt="Kotlin" height="50" /></a>  
-<a href="https://www.java.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/java-original-wordmark.svg" alt="Java" height="50" /></a>  
-<a href="https://www.php.net/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/php-original.svg" alt="PHP" height="50" /></a>  
-<a href="https://nodejs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nodejs-original-wordmark.svg" alt="Node.js" height="50" /></a>  
-<a href="https://www.mysql.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="50" /></a>  
-<a href="https://mariadb.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mariadb.png" alt="Maria DB" height="50" /></a>  
-<a href="https://www.apachefriends.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/xampp.png" alt="XAMPP" height="50" /></a>  
-<a href="https://www.figma.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/figma-icon.svg" alt="Figma" height="50" /></a>  
 </div>
 
+---
 
+## 🚀 About Me
 
+<img align="right" alt="Coding" width="320" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" />
 
-</td></tr></table>  
+- 💻 I build **web, mobile, and backend** projects  
+- 📱 I work with **Android, Kotlin, and Java**  
+- 🌐 I enjoy creating **modern frontend interfaces**  
+- 🛠️ I use **Python, PHP, Node.js, MySQL, and MariaDB**  
+- 🎨 I also work with **Figma** and care about **clean UI/UX**  
+- ⚡ I like projects that are **practical, fast, and visually strong**
 
-<br/>  
+<br clear="right"/>
 
+---
 
-## Connect with me  
+## 🧠 Tech Stack
+
 <div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,vue,androidstudio,kotlin,java,python,php,nodejs,mysql,figma,c&perline=7" />
+
+</div>
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=RomanVasylyk&show_icons=true&count_private=true&hide_border=true&theme=tokyonight" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RomanVasylyk&layout=compact&hide_border=true&theme=tokyonight" />
+
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=RomanVasylyk&theme=tokyonight&hide_border=true" />
+</div>
+
+---
+
+## 📈 Activity Graph
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RomanVasylyk&theme=tokyo-night&hide_border=true&area=true" width="95%" />
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=RomanVasylyk&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" />
+</div>
+
+---
+
+## 🧩 More About Me
+
+<details>
+<summary><b>💼 Main Skills</b></summary>
+<br/>
+
+- Frontend: **HTML, CSS, JavaScript, Bootstrap, Vue.js**
+- Mobile: **Android, Kotlin, Java**
+- Backend: **Node.js, PHP, Python**
+- Database: **MySQL, MariaDB**
+- Design & Tools: **Figma, XAMPP, Git, GitHub**
+- Other: **C**
+
+</details>
+
+<details>
+<summary><b>📚 Currently Improving</b></summary>
+<br/>
+
+- Android app development  
+- Full-stack project architecture  
+- UI/UX design quality  
+- Better project presentation on GitHub  
+- Clean and modern portfolio structure  
+
+</details>
+
+<details>
+<summary><b>⚡ Developer Mindset</b></summary>
+<br/>
+
+- Build practical things  
+- Keep code and design clean  
+- Focus on useful results  
+- Make projects look professional  
+
+</details>
+
+---
+
+## 🌍 Connect With Me
+
+<div align="center">
+
 <a href="https://github.com/RomanVasylyk" target="_blank">
-<img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white alt=github style="margin-bottom: 5px;" />
-</a>  
-</div>  
-  
+  <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-<br/>  
+</div>
 
+---
 
-## Github Stats  
-
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=RomanVasylyk&show_icons=true&count_private=true&hide_border=true" align="center" /></div>  
-
-<br/>  
-
-![trophy](https://github-profile-trophy.vercel.app/?username=RomanVasylyk)
-
-<br/>  
-
-## Recent Blog Posts  
-  
-<br/>  
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=RomanVasylyk&" alt="RomanVasylyk" /></p>
-
-
+## 💬 Quote
 
 <div align="center">
-<img src="https://komarev.com/ghpvc/?username=RomanVasylyk&&style=flat-square" align="center" />
-</div>  
-  
 
+### *"Code should not only work — it should feel alive."*
 
+</div>
 
+---
 
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0f2027,50:203a43,100:2c5364" width="100%" />
 
-
+</div>
