@@ -1,143 +1,109 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f2027,50:203a43,100:2c5364&text=Roman%20Vasylyk&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Android%20Developer%20%7C%20Creative%20Builder&descAlignY=58&descSize=18" width="100%" />
-
-# Hi there, I'm Roman Vasylyk 👋
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=23&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Full-Stack+Developer;Android+Developer;Frontend+and+Backend+Builder;Creating+modern+and+practical+projects" alt="Typing SVG" />
-
-<br/>
-
-<a href="https://github.com/RomanVasylyk" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-RomanVasylyk-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<img src="https://komarev.com/ghpvc/?username=RomanVasylyk&style=for-the-badge&color=0e75b6" />
-<img src="https://img.shields.io/github/followers/RomanVasylyk?style=for-the-badge&logo=github&color=1f6feb" />
-
-</div>
-
----
-
-## 🚀 About Me
-
-<img align="right" alt="Coding" width="320" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" />
-
-- 💻 I build **web, mobile, and backend** projects  
-- 📱 I work with **Android, Kotlin, and Java**  
-- 🌐 I enjoy creating **modern frontend interfaces**  
-- 🛠️ I use **Python, PHP, Node.js, MySQL, and MariaDB**  
-- 🎨 I also work with **Figma** and care about **clean UI/UX**  
-- ⚡ I like projects that are **practical, fast, and visually strong**
-
-<br clear="right"/>
-
----
-
-## 🧠 Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,vue,androidstudio,kotlin,java,python,php,nodejs,mysql,figma,c&perline=7" />
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=RomanVasylyk&show_icons=true&count_private=true&hide_border=true&theme=tokyonight" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RomanVasylyk&layout=compact&hide_border=true&theme=tokyonight" />
-
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=RomanVasylyk&theme=tokyonight&hide_border=true" />
-</div>
-
----
-
-## 📈 Activity Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RomanVasylyk&theme=tokyo-night&hide_border=true&area=true" width="95%" />
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=RomanVasylyk&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" />
-</div>
-
----
-
-## 🧩 More About Me
-
-<details>
-<summary><b>💼 Main Skills</b></summary>
-<br/>
-
-- Frontend: **HTML, CSS, JavaScript, Bootstrap, Vue.js**
-- Mobile: **Android, Kotlin, Java**
-- Backend: **Node.js, PHP, Python**
-- Database: **MySQL, MariaDB**
-- Design & Tools: **Figma, XAMPP, Git, GitHub**
-- Other: **C**
-
-</details>
-
-<details>
-<summary><b>📚 Currently Improving</b></summary>
-<br/>
-
-- Android app development  
-- Full-stack project architecture  
-- UI/UX design quality  
-- Better project presentation on GitHub  
-- Clean and modern portfolio structure  
-
-</details>
-
-<details>
-<summary><b>⚡ Developer Mindset</b></summary>
-<br/>
-
-- Build practical things  
-- Keep code and design clean  
-- Focus on useful results  
-- Make projects look professional  
-
-</details>
-
----
-
-## 🌍 Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/RomanVasylyk" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://github.com/RomanVasylyk?tab=repositories">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RomanVasylyk/RomanVasylyk/main/assets/city-dark.svg">
+    <img src="https://raw.githubusercontent.com/RomanVasylyk/RomanVasylyk/main/assets/city-light.svg" width="100%" alt="Isometric city where each landmark is one of my projects: a castle for Smart Tourism, a running track for Safe Fitness, an office for Internship Manager, a conference hall for nConnect, a clock tower for Work Hours Tracker and an arcade for my games.">
+  </picture>
 </a>
 
-</div>
+## Android, backend and web developer in Nitra, Slovakia
 
----
+I'm doing a master's in applied informatics at Constantine the Philosopher University, and this city is my portfolio. Every landmark is a project I built or helped build. The dotted line takes you past all six.
 
-## 💬 Quote
+[LinkedIn](https://www.linkedin.com/in/roman-vasylyk) &nbsp; [All repositories](https://github.com/RomanVasylyk?tab=repositories)
 
-<div align="center">
+<br>
 
-### *"Code should not only work — it should feel alive."*
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RomanVasylyk/RomanVasylyk/main/assets/smart-tourism-dark.svg">
+  <img align="right" src="https://raw.githubusercontent.com/RomanVasylyk/RomanVasylyk/main/assets/smart-tourism-light.svg" width="34%" alt="">
+</picture>
 
-</div>
+### 1. [Smart Tourism](https://github.com/RomanVasylyk/smart-tourism-personalized-city-tours)
 
----
+My master's thesis. Tell it how much time you have, what you like and how fast you walk, and it plans a round trip through the city. It checks opening hours, can put you on a city bus, and works for five Slovak cities. More than 200 automated tests cover the app, the API and the data pipeline.
 
-<div align="center">
+**App** Kotlin, Jetpack Compose, MapLibre<br>
+**Backend** FastAPI, PostGIS, OSRM, Docker
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0f2027,50:203a43,100:2c5364" width="100%" />
+<br clear="both">
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RomanVasylyk/RomanVasylyk/main/assets/safe-fitness-dark.svg">
+  <img align="right" src="https://raw.githubusercontent.com/RomanVasylyk/RomanVasylyk/main/assets/safe-fitness-light.svg" width="34%" alt="">
+</picture>
+
+### 2. [Safe Fitness](https://github.com/RomanVasylyk/Safe-Fitness-Applications-Development)
+
+My bachelor's thesis: a fitness tracker with no cloud. The watch reads its sensors and sends the data to the phone over Bluetooth, and that is where it stays. The phone turns it into day, week, month and year charts.
+
+**App** Kotlin, Wear OS, Room
+
+<br clear="both">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RomanVasylyk/RomanVasylyk/main/assets/internship-manager-dark.svg">
+  <img align="right" src="https://raw.githubusercontent.com/RomanVasylyk/RomanVasylyk/main/assets/internship-manager-light.svg" width="34%" alt="">
+</picture>
+
+### 3. [Internship Manager](https://github.com/YehorSk/internship-manager-web)
+
+A team project that takes student internships from request to approval, with separate views for students, companies and supervisors. On the front end I built the reports with CSV export, the multilingual interface, search and filters, and Cypress tests.
+
+**Web** Vue 3, Vuetify, Pinia, Cypress<br>
+**Backend** [Laravel REST API](https://github.com/YehorSk/internship-manager-api) with OAuth 2.0
+
+<br clear="both">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RomanVasylyk/RomanVasylyk/main/assets/nconnect-dark.svg">
+  <img align="right" src="https://raw.githubusercontent.com/RomanVasylyk/RomanVasylyk/main/assets/nconnect-light.svg" width="34%" alt="">
+</picture>
+
+### 4. [nConnect](https://github.com/YehorSk/nConnect)
+
+A conference website with its own admin panel, built by a team of three. Visitors sign up for talks, and the system blocks overlapping sessions and full rooms. My part included speaker management, time slots, search and pagination.
+
+**Web** Vue 3, Vuetify, Pinia<br>
+**Backend** Laravel
+
+<br clear="both">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RomanVasylyk/RomanVasylyk/main/assets/work-hours-dark.svg">
+  <img align="right" src="https://raw.githubusercontent.com/RomanVasylyk/RomanVasylyk/main/assets/work-hours-light.svg" width="34%" alt="">
+</picture>
+
+### 5. [Work Hours Tracker](https://github.com/RomanVasylyk/Work-hours-tracker)
+
+An Android app for anyone paid by the hour. It logs shifts, adds night, weekend and holiday bonuses, and charts what you earned. It also makes PDF invoices with a PAY by square payment code and keeps encrypted backups.
+
+**App** Kotlin, Room, Hilt, WorkManager
+
+<br clear="both">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RomanVasylyk/RomanVasylyk/main/assets/games-dark.svg">
+  <img align="right" src="https://raw.githubusercontent.com/RomanVasylyk/RomanVasylyk/main/assets/games-light.svg" width="34%" alt="">
+</picture>
+
+### 6. Games
+
+Small games I made during my bachelor's.
+
+**Unity, C#** [Pacman](https://github.com/RomanVasylyk/Pacman), [Platformer](https://github.com/RomanVasylyk/Platformer), [Bee and Hive](https://github.com/RomanVasylyk/Bee-and-hive), [Flappy Bee](https://github.com/RomanVasylyk/Flappy-bee)<br>
+**JavaFX** [Tetris](https://github.com/RomanVasylyk/Tetris), [Sokoban](https://github.com/RomanVasylyk/Sokoban), [Moorhuhn](https://github.com/RomanVasylyk/MoorHuhn)
+
+<br clear="both">
+
+## What I work with
+
+**Mobile** Kotlin, Java, Jetpack Compose, Room, Wear OS<br>
+**Backend** Python with FastAPI, PHP with Laravel<br>
+**Web** Vue.js<br>
+**Databases** PostgreSQL, MySQL, MongoDB, SQLite<br>
+**Infrastructure** Docker, Kubernetes, AWS<br>
+**Testing** manual and automated, with pytest, JUnit and Cypress<br>
+**Games and design** Unity, C#, Figma
+
+I have also done quality control on car parts at Formel D and compared 12 online learning platforms as a research intern at Teacher.sk. I speak Ukrainian, Slovak, English and Russian.
+
