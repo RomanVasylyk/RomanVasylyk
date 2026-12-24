@@ -1,11 +1,3 @@
-"""Isometric drawing helpers for the project city in README.md.
-
-    pip install fonttools
-    python scripts/scenes.py
-
-scenes.py holds the layout, labels and landmarks; this file only draws. Every image is a self-contained SVG written to assets/. Text is converted to
-outlines, so nothing is loaded from the network when the README is viewed.
-"""
 import math
 import random
 from pathlib import Path
@@ -15,9 +7,7 @@ from fontTools.ttLib import TTFont
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE.parent / "assets"
-TW, TH, ZH = 48, 24, 48  # screen size of one grid unit
-
-# ---------------------------------------------------------------- colour
+TW, TH, ZH = 48, 24, 48
 
 
 def rgb(h):
@@ -47,10 +37,10 @@ NIGHT = dict(
 GRASS, PAVE, ROAD, WATER = "#a9cf9b", "#e6e2d6", "#c9ccc9", "#7cc0d6"
 SOIL, ROCK = "#b98b62", "#8f7a6b"
 WALL, SAND, BRICK, SLATE, COPPER, TILE = "#f3ead9", "#e4cfa6", "#c0694f", "#6d7d88", "#5aa690", "#cf5f43"
-# surfaces that need their own night colour instead of the generic tint
 NIGHT_BASE = {GRASS: "#1d4d47", "#8dbb7e": "#205750", "#a4cd92": "#28665b", "#7fae72": "#1f5a4c", PAVE: "#3f566b", ROAD: "#2b3d52",
               WATER: "#1b5a86", SOIL: "#4a3f48", ROCK: "#363442", "#7fb873": "#256b55", "#c8674c": "#7d4650",
-              "#5f9d62": "#2f7d68", "#74ad63": "#3a8a6c", "#4f8c63": "#27705f"}
+              "#5f9d62": "#2f7d68", "#74ad63": "#3a8a6c", "#4f8c63": "#27705f",
+              "#ef8637": "#b4672f", "#f2b84b": "#a27a3a", "#d9a066": "#7a5f52", "#a87443": "#4c3b3f"}
 LEAF = ["#5f9d62", "#74ad63", "#4f8c63"]
 
 
@@ -62,7 +52,6 @@ class Scene:
         self.rnd = random.Random(seed)
         self.n = 0
 
-    # projection: i runs right-down, j runs left-down, z runs up
     def P(self, i, j, z=0.0):
         return self.ox + (i - j) * TW, self.oy + (i + j) * TH - z * ZH
 
@@ -94,7 +83,16 @@ class Scene:
         self.raw(f'<path d="{self.d([self.P(*p) for p in pts3], False)}" fill="none" stroke="{stroke}" '
                  f'stroke-width="{w}"{extra}/>')
 
-    # ------------------------------------------------------------ solids
+    def plane(self, i, j, z, face):
+        x, y = self.P(i, j, z)
+        a, b, c, d = {"left": (TW, TH, 0, ZH), "right": (TW, -TH, 0, ZH), "flat": (TW, TH, -TW, TH)}[face]
+        return f"matrix({a} {b} {c} {d} {x:.1f} {y:.1f})"
+
+    def sign(self, i, j, z, face, s, size, fill, anchor="start", font="bold"):
+        d, w = outline(s, font, 100)
+        x = {"start": 0, "middle": -w / 2, "end": -w}[anchor]
+        self.raw(f'<g transform="{self.plane(i, j, z, face)}"><path transform="scale({size / 100:g}) translate({x:.1f} 0)" d="{d}" fill="{fill}"/></g>')
+
     def flat(self, i, j, w, d, c, z=0.0, face="flat"):
         self.poly([(i, j, z), (i + w, j, z), (i + w, j + d, z), (i, j + d, z)], self.lit(c, face))
 
@@ -112,10 +110,10 @@ class Scene:
         self.poly([(i + w, j + d, z), (i + w, j, z), (i + w, j, t), (i + w, j + d, t)], self.lit(c, "right"))
         self.poly([(i, j, t), (i + w, j, t), (i + w, j + d, t), (i, j + d, t)], self.lit(top or c, "top"))
 
-    def wl(self, i, j, z, w, h, c, face="left"):  # rectangle on a left-facing wall
+    def wl(self, i, j, z, w, h, c, face="left"):
         self.poly([(i, j, z), (i + w, j, z), (i + w, j, z + h), (i, j, z + h)], c)
 
-    def wr(self, i, j, z, w, h, c):  # rectangle on a right-facing wall
+    def wr(self, i, j, z, w, h, c):
         self.poly([(i, j, z), (i, j - w, z), (i, j - w, z + h), (i, j, z + h)], c)
 
     def glass(self, side, i, j, z, w, h, lit=.55):
@@ -132,7 +130,6 @@ class Scene:
         self.poly(q, c, extra)
 
     def windows(self, i, j, w, d, z, h, cols_l, cols_r, rows, m=.12, lit=.55, fw=.55, fh=.55):
-        """Even window grid on both visible walls of a box."""
         for r in range(rows):
             ch = (h - 2 * m) / rows
             zz = z + m + r * ch + ch * (1 - fh) / 2
@@ -144,7 +141,6 @@ class Scene:
                 self.glass("r", i + w, j + d - m - k * cw - cw * (1 - fw) / 2, zz, cw * fw, ch * fh, lit)
 
     def gable(self, i, j, w, d, z, rh, c, axis="i", e=.06, wall=WALL):
-        """Pitched roof; ridge runs along `axis`."""
         a, b, zz = z - e * .8, z + rh, z
         if axis == "i":
             m = j + d / 2
@@ -176,7 +172,6 @@ class Scene:
         self.raw(f'<ellipse cx="{x:.1f}" cy="{y-hh:.1f}" rx="{rx:.1f}" ry="{ry:.1f}" fill="{self.lit(top or c, "top")}"/>')
 
     def lathe(self, i, j, z, prof, c):
-        """Solid of revolution from (radius, height) pairs, smoothed."""
         x, y = self.P(i, j, z)
         k = TW * 1.2
         R = [(x + r * k, y - h * ZH) for r, h in prof]
@@ -193,7 +188,6 @@ class Scene:
         self.raw(f'<path d="M{R[0][0]:.1f} {R[0][1]:.1f}{smooth(R)}L{L[0][0]:.1f} {L[0][1]:.1f}{smooth(L)}'
                  f'A{rb*k:.1f} {rb*k*.5:.1f} 0 0 0 {R[0][0]:.1f} {R[0][1]:.1f}Z" fill="{g}"/>')
 
-    # ------------------------------------------------------------ greenery and houses
     def tree(self, i, j, s=1.0, kind=None, z=0.0):
         x, y = self.P(i, j, z)
         c = self.rnd.choice(LEAF)
@@ -229,7 +223,6 @@ class Scene:
         self.raw(f'<path d="M{x:.1f} {y:.1f}v-27" stroke="{self.lit("#5c6b73","right")}" stroke-width="2"/>'
                  f'<circle cx="{x:.1f}" cy="{y-29:.1f}" r="3.6" fill="{"#ffe3a1" if n else "#f7f3e6"}" stroke="{self.lit("#5c6b73","right")}" stroke-width="1"/>')
 
-    # ------------------------------------------------------------ text
     def text(self, s, x, y, size, fill, font="semibold", anchor="start", over=True):
         d, w = outline(s, font, size)
         x -= {"start": 0, "middle": w / 2, "end": w}[anchor]
@@ -253,21 +246,18 @@ class Scene:
         self.text(str(n), x, cy + 9.8, 28, p["pin_ink"], "bold", "middle")
 
     def letters(self, s, i, j, size, depth, face, side, top, gap=.06):
-        """Extruded capitals standing on a line of constant i, reading up-right. Returns end j."""
         placed, from_j = [], j
         for n, ch in enumerate(s):
             contours, adv = flat_glyph(ch, "bold", size)
             placed.append((contours, from_j))
             from_j -= adv + gap - KERN.get(s[n:n + 2], 0)
-        for contours, from_j in reversed(placed):  # far letters first
+        for contours, from_j in reversed(placed):
             quads = []
             for c in contours:
                 for (x0, y0), (x1, y1) in zip(c, c[1:] + c[:1]):
-                    # outward normal for TrueType winding (outer contours clockwise)
                     nx, nz = -(y1 - y0), (x1 - x0)
                     ln = math.hypot(nx, nz) or 1
                     nx, nz = nx / ln, nz / ln
-                    # text x runs along -j
                     vis = -nx + .816 * nz
                     if vis <= 0.02:
                         continue
@@ -322,7 +312,6 @@ def outline(s, font, size):
 
 
 def flat_glyph(ch, font, cap):
-    """Glyph as polylines in grid units, scaled so capitals are `cap` tall."""
     f = FONTS[font]
     gs, g = f.getGlyphSet(), f.getBestCmap()[ord(ch)]
     k = cap / f["OS/2"].sCapHeight

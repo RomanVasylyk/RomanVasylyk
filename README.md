@@ -1,13 +1,13 @@
 <a href="https://github.com/RomanVasylyk?tab=repositories">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RomanVasylyk/RomanVasylyk/main/assets/city-dark.svg">
-    <img src="https://raw.githubusercontent.com/RomanVasylyk/RomanVasylyk/main/assets/city-light.svg" width="100%" alt="Isometric city where each landmark is one of my projects: a castle for Smart Tourism, a running track for Safe Fitness, an office for Internship Manager, a conference hall for nConnect, a clock tower for Work Hours Tracker and an arcade for my games.">
+    <img src="https://raw.githubusercontent.com/RomanVasylyk/RomanVasylyk/main/assets/city-light.svg" width="100%" alt="Isometric city where each landmark is one of my projects: a castle for Smart Tourism, a running track for Safe Fitness, an office for Internship Manager, a conference hall for nConnect, a clock tower for Work Hours Tracker, a production line for the coin machine I program at Mühlbauer, a shop with a long receipt for Chek, a plate seen through a phone for CalAI and an arcade for my games.">
   </picture>
 </a>
 
 ## Android, backend and web developer in Nitra, Slovakia
 
-I'm doing a master's in applied informatics at Constantine the Philosopher University, and this city is my portfolio. Every landmark is a project I built or helped build. The dotted line takes you past all six.
+I'm doing a master's in applied informatics at Constantine the Philosopher University, and alongside it I write C++ that controls machines at Mühlbauer. This city is my portfolio. Every landmark is a project I built or helped build. The dotted line takes you past all nine.
 
 [LinkedIn](https://www.linkedin.com/in/roman-vasylyk) &nbsp; [All repositories](https://github.com/RomanVasylyk?tab=repositories)
 
@@ -20,7 +20,7 @@ I'm doing a master's in applied informatics at Constantine the Philosopher Unive
 
 ### 1. [Smart Tourism](https://github.com/RomanVasylyk/smart-tourism-personalized-city-tours)
 
-My master's thesis. Tell it how much time you have, what you like and how fast you walk, and it plans a round trip through the city. It checks opening hours, can put you on a city bus, and works for five Slovak cities. More than 200 automated tests cover the app, the API and the data pipeline.
+My master's thesis. Tell it how much time you have, what you like and how fast you walk, and it plans a round trip through the city. It checks opening hours, can put you on a city bus, and works for five Slovak cities.
 
 **App** Kotlin, Jetpack Compose, MapLibre<br>
 **Backend** FastAPI, PostGIS, OSRM, Docker
@@ -82,11 +82,51 @@ An Android app for anyone paid by the hour. It logs shifts, adds night, weekend 
 <br clear="both">
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RomanVasylyk/RomanVasylyk/main/assets/coin-machine-dark.svg">
+  <img align="right" src="https://raw.githubusercontent.com/RomanVasylyk/RomanVasylyk/main/assets/coin-machine-light.svg" width="34%" alt="">
+</picture>
+
+### 6. Coin machine at Mühlbauer
+
+My job alongside my studies. I wrote the C++ that controls the swivel arm, the stamp and the separator of this training machine. The arm carries a coin to the stamp, and the separator packs it into a box that moves out after the fourth coin. Every step waits until a sensor confirms the one before it. If a box is missing, the machine stops and reports an error.
+
+**Control** C++
+
+<br clear="both">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RomanVasylyk/RomanVasylyk/main/assets/chek-dark.svg">
+  <img align="right" src="https://raw.githubusercontent.com/RomanVasylyk/RomanVasylyk/main/assets/chek-light.svg" width="34%" alt="">
+</picture>
+
+### 7. Chek
+
+An Android app that reads shop receipts. Scan the QR code on a Slovak receipt and it loads every item from the tax authority's eKasa service, then shows where your money goes and which shop is cheaper. It also compares the Kaufland and Lidl flyers with what you usually pay, so you can tell a real discount from a printed one. More than 600 automated tests. The code is private.
+
+**App** Kotlin, Jetpack Compose, Room, Firebase, Gemini API
+
+<br clear="both">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RomanVasylyk/RomanVasylyk/main/assets/calai-dark.svg">
+  <img align="right" src="https://raw.githubusercontent.com/RomanVasylyk/RomanVasylyk/main/assets/calai-light.svg" width="34%" alt="">
+</picture>
+
+### 8. CalAI
+
+A calorie diary that starts with a photo. Take a picture of your meal or describe it in words, and Gemini estimates its weight, calories, protein, fat and carbs. Up to four people can share one diary, each with their own daily goal. The colours work like a thermal camera, so a day warms up as you eat. The code is private.
+
+**App** Kotlin, Jetpack Compose, Firebase, Gemini API<br>
+**Web** React, Vite, Vercel
+
+<br clear="both">
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RomanVasylyk/RomanVasylyk/main/assets/games-dark.svg">
   <img align="right" src="https://raw.githubusercontent.com/RomanVasylyk/RomanVasylyk/main/assets/games-light.svg" width="34%" alt="">
 </picture>
 
-### 6. Games
+### 9. Games
 
 Small games I made during my bachelor's.
 
@@ -98,9 +138,10 @@ Small games I made during my bachelor's.
 ## What I work with
 
 **Mobile** Kotlin, Java, Jetpack Compose, Room, Wear OS<br>
+**Machines** C++, Automation Core<br>
 **Backend** Python with FastAPI, PHP with Laravel<br>
-**Web** Vue.js<br>
-**Databases** PostgreSQL, MySQL, MongoDB, SQLite<br>
+**Web** Vue.js, React<br>
+**Databases** PostgreSQL, MySQL, MongoDB, SQLite, Firestore<br>
 **Infrastructure** Docker, Kubernetes, AWS<br>
 **Testing** manual and automated, with pytest, JUnit and Cypress<br>
 **Games and design** Unity, C#, Figma
