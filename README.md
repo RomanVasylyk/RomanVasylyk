@@ -105,5 +105,3 @@ Small games I made during my bachelor's.
 **Testing** manual and automated, with pytest, JUnit and Cypress<br>
 **Games and design** Unity, C#, Figma
 
-I have also done quality control on car parts at Formel D and compared 12 online learning platforms as a research intern at Teacher.sk. I speak Ukrainian, Slovak, English and Russian.
-
